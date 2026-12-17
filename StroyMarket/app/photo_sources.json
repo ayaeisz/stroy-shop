@@ -1,0 +1,134 @@
+{
+  "cement": {
+    "fallback": "cement",
+    "url": "https://bsm64.ru/f/store/item/51/08251/cover/preview.jpg",
+    "source": "https://bsm64.ru/store/product/cement/"
+  },
+  "plaster": {
+    "fallback": "mix",
+    "url": "https://images.satu.kz/112832561_w640_h640_112832561.jpg",
+    "source": "https://xn--80aaomcqcorfemf.kz/p69745201-rotband-shtukaturka-gipsovaya.html",
+    "alternatives": [
+      {
+        "url": "https://www.kgsnab.ru/upload/iblock/07a/7d23tm9ivhsxp34w2v5837b6boou41nq.png",
+        "source": "https://www.kgsnab.ru/blog/gipsovaya-shtukaturka-dlya-potolka-preimushchestva-i-nedostatki/"
+      }
+    ]
+  },
+  "adhesive": {
+    "fallback": "mix",
+    "url": "https://images.tdcsm.ru/product_images/normal/stock/product_images/4/4mysx0e8p5ib71hl.jpg",
+    "source": "https://tdcsm.ru/product/00121590/"
+  },
+  "putty": {
+    "fallback": "mix",
+    "url": "https://cdn.lemanapro.ru/lmru/image/upload/c_pad/q_auto/f_auto/w_1000/h_1000/v1754481228/lmcode/jNieyvBzKEabRiDk2D_6Pg/82034158.png",
+    "source": "https://ufa.lemanapro.ru/product/shpaklevka-gipsovaya-finishnaya-volma-finish-20-kg-82034158/"
+  },
+  "brick": {
+    "fallback": "brick",
+    "url": "https://images.satu.kz/145970095_w640_h640_145970095.jpg",
+    "source": "https://tvoydom.kz/kz/p84794628-krasnyj-kirpich-25012065.html"
+  },
+  "block": {
+    "fallback": "block",
+    "url": "https://s3.omarket.kz/catalog/products/72d/1sG60Hvmc4jf53Knc5W1ILpfQH8x31DosBoo6NiR.jpg",
+    "source": "https://omarket.kz/catalog/ecc_stroitelstvo_remont/ecc_stroitelnye_materialy/stroitelnye-bloki/avtoklavnyy-gazoblok-600300200-kazgazoblok.html",
+    "alternatives": [
+      {
+        "url": "https://resources.cdn-kaspi.kz/img/m/p/had/h0c/64405320171550.jpg?format=gallery-large",
+        "source": "https://kaspi.kz/shop/p/tau-stroi-gazoblok-avtoklavnyi-teploblok-600h300h200-1-kub-m-103719742/"
+      },
+      {
+        "url": "https://cdn.stroylandiya.ru/upload/iblock/092/zrbbmwdadgn3b5t6tf2iyq3dmysnffl1.jpg",
+        "source": "https://novotroitsk.stroylandiya.ru/products/gazoblok-stenovoy-600kh300kh200-mm-d500/"
+      }
+    ]
+  },
+  "facing_brick": {
+    "fallback": "brick",
+    "url": "https://ryazan.moskeram.ru/upload/iblock/a62/a621201600e79f4bb3fe7e64bae0ce55.jpg",
+    "source": "https://ryazan.moskeram.ru/catalog/kirpich/oblitsovochnyy_kirpich/oblitsovochnyy-pustotelyy-m-150-008002.html"
+  },
+  "wood": {
+    "fallback": "wood",
+    "url": "https://stlwood.ru/userfls/shop/large/2285_doska-obreznaya-kamernoy-su.png",
+    "source": "https://stlwood.ru/doska-obreznaya-25-150-3000/"
+  },
+  "beam": {
+    "fallback": "wood",
+    "url": "https://cdn.contentspeed.ro/maxbau.websales.ro/cs-content/cs-photos/products/original/grinda-100-x-100-x-3000-mm-003mcbuc_10553_1_1641544109.jpg",
+    "source": "https://www.maxbau.ro/grinda-din-lemn-100-x-100-x-3000-mm-10200022.html"
+  },
+  "board": {
+    "fallback": "board",
+    "url": "https://venbud.ua/image/cache/catalog/old_products/ee0ecfdf70496ae7923fdd990bc6e84f-600x600.jpg",
+    "source": "https://venbud.ua/ru/product/plita-osb-3-12h2500h1250-mm-90-sht"
+  },
+  "insulation": {
+    "fallback": "insulation",
+    "url": "https://static.insales-cdn.com/images/products/1/3114/466914346/%D0%BF%D1%80%D0%BE%D0%BB%D1%80%D0%BE%D0%BF%D0%BE.jpg",
+    "source": "https://xn--j1abkid0f.xn--p1ai/product/izover-teplyy-dom-plita-50mm"
+  },
+  "foam": {
+    "fallback": "insulation",
+    "url": "https://cdn.starwebserver.se/shops/velltra-se/files/004340567.jpg",
+    "source": "https://www.velltra.se/en/product/cell-plastic-eps-s100-600x1200x50mm-7-2-sq-m-finja-601005001",
+    "alternatives": [
+      {
+        "url": "https://images.satu.kz/185411676_w1280_h640_185411676.jpg",
+        "source": "https://keremet-company.kz/p100528848-penoplast-50mm.html"
+      }
+    ]
+  },
+  "paint": {
+    "fallback": "paint",
+    "url": "https://cdn.vseinstrumenti.ru/images/goods/stroitelnye-materialy/otdelochnye-materialy/1262620/560x504/66592285.jpg",
+    "source": "https://www.vseinstrumenti.ru/product/kraska-alpina-new-ultraweiss-ekstrabelaya-interernaya-matovaya-10-l-948102065-1262620/"
+  },
+  "primer": {
+    "fallback": "paint",
+    "url": "https://cdn.lemanapro.ru/lmru/image/upload/c_pad/q_auto/f_auto/w_1000/h_1000/v1737106170/lmcode/KQqoqED1Tk25FeDhQ5A7aA/12757481.png",
+    "source": "https://lemanapro.ru/product/gruntovka-glubokogo-proniknoveniya-cerezit-ct17-5-l-12757481/"
+  },
+  "tile": {
+    "fallback": "tile",
+    "url": "https://media.falabella.com/sodimacCO/908644_02/w%3D1160",
+    "source": "https://www.homecenter.com.co/homecenter-co/product/908644/pared-ceramica-blanca-plana-mate-30x60cm-caja-18-m2-holztek/908644/"
+  },
+  "drywall": {
+    "fallback": "board",
+    "url": "https://i.1.creatium.io/disk2/38/3d/2e/904713b03f746d1b81867d198d6e2807a6/knauf_obichka_12_5.webp",
+    "source": "https://stroyakov.ru/catalog/Knauf-12-5-mm"
+  },
+  "tools": {
+    "fallback": "tools",
+    "url": "https://denzelshop.ru/wa-data/public/shop/products/50/35/13550/images/44387/44387.970.jpg",
+    "source": "https://denzelshop.ru/drel-shurupovert-akkumulyatornaya-cdl-18-02bm-li-ion-18-v-2/"
+  },
+  "fastener": {
+    "fallback": "fastener",
+    "url": "https://media.adeo.com/mkp/e82c6a222d5e469d1f3a21010f542a46/media.jpg",
+    "source": "https://www.leroymerlin.pl/produkty/wkrety-do-drewna-uniwersalne-6x100mm-100szt-99059265.html"
+  },
+  "tape": {
+    "fallback": "tools",
+    "url": "https://cdn.vseinstrumenti.ru/images/goods/ruchnoj-instrument/ruchnoj-izmeritelnyj-instrument/8557005/1000x1000/97302795.jpg",
+    "source": "https://www.vseinstrumenti.ru/product/ruletka-5m-h-25mm-obrezinennyj-korpus-avtomaticheskaya-fiksatsiya-denzel-31552-8557005/"
+  },
+  "pipe": {
+    "fallback": "pipe",
+    "url": "https://bednarek.sklep.pl/10608-large_default/rura-pp-25-4mb.jpg",
+    "source": "https://bednarek.sklep.pl/instalacje-zgrzewane-pp/4334-rura-pp-25-4mb.html"
+  },
+  "coupling": {
+    "fallback": "pipe",
+    "url": "https://krantik.com/image/cache/catalog/1024-1024-new/ppr-mutfa-raftek-1024x1024.jpg",
+    "source": "https://krantik.com/mufta-ppr-25.html"
+  },
+  "hero": {
+    "fallback": "generic",
+    "url": "https://www.arcbuildingsupplies.com/assets/hero-merchant-KvOXhk5K.jpg",
+    "source": "https://www.arcbuildingsupplies.com/"
+  }
+}

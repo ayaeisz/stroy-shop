@@ -1,0 +1,2 @@
+Админ аккаунт - Л: admin@stroy.local/П: Admin12345!
+Пользователь - Л: test@test.ru/П: test123123

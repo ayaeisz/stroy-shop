@@ -1,0 +1,10 @@
+{% extends 'base.html' %}{% block title %}Личный кабинет{% endblock %}{% block content %}<div class="crumb"><a href="/">Главная</a> / Личный кабинет</div><h1 class="page-title">Личный кабинет</h1><div class="account-layout"><aside class="panel profile"><div class="avatar">{{user.name[0]|upper}}</div><h2>{{user.name}}</h2><p class="muted">{{user.email}}</p><p>{{'Администратор' if user.role=='admin' else 'Покупатель'}}</p>{% if user.role=='admin' %}<a class="btn" href="/admin">Управление каталогом</a>{% endif %}<a class="btn secondary" href="#password-settings">Изменить пароль</a><button class="btn secondary" id="logout">Выйти</button></aside><section class="account-content"><section class="panel password-panel" id="password-settings" aria-labelledby="password-heading">
+<h2 id="password-heading">Изменение пароля</h2>
+<p class="muted small">Введите текущий пароль. Новый пароль должен содержать не менее 8 символов и не более 72 байт. После сохранения потребуется войти снова.</p>
+<form id="password-form" method="post" action="/api/auth/change-password">
+<label>Текущий пароль<input name="current_password" type="password" required maxlength="72" autocomplete="current-password"></label>
+<label>Новый пароль<input name="new_password" type="password" required minlength="8" maxlength="72" autocomplete="new-password"></label>
+<label>Повторите новый пароль<input name="confirm_password" type="password" required minlength="8" maxlength="72" autocomplete="new-password"></label>
+<p class="form-error" id="password-error" role="alert"></p>
+<button class="btn" type="submit">Сохранить пароль</button>
+</form></section><h2>История заказов</h2><div id="orders">Загрузка…</div></section></div>{% endblock %}{% block scripts %}<script defer src="/static/account.js?v=2"></script>{% endblock %}

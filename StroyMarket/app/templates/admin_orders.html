@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}Заказы покупателей{% endblock %}
+{% block content %}
+<div class="crumb"><a href="/">Главная</a> / <a href="/admin">Администрирование</a> / Заказы покупателей</div>
+<h1 class="page-title">Управление магазином</h1>
+<div class="admin-tabs">
+  <a class="btn secondary" href="/admin">Товары и категории</a>
+  <a class="btn" href="/admin/orders" aria-current="page">Заказы покупателей</a>
+</div>
+<section class="admin-orders-heading">
+  <div><h2>Все заказы</h2><p class="muted">Всего заказов: {{ orders|length }}</p></div>
+  <a class="btn secondary" href="/admin/orders">Обновить список</a>
+</section>
+{% for order in orders %}
+<article class="panel order admin-order">
+  <div class="order-head">
+    <div><h3>Заказ № {{ order.id }}</h3><div class="muted small">{{ order.created_at.strftime('%d.%m.%Y %H:%M') }} UTC</div></div>
+    <span class="status">{{ order.status }}</span>
+  </div>
+  <div class="admin-order-info">
+    <div><h4>Покупатель (аккаунт)</h4><p>{{ order.user.name }}</p><p class="muted">{{ order.user.email }}</p><p class="small muted">ID: {{ order.user_id }}</p></div>
+    <div><h4>Получатель и контакты</h4><p>{{ order.recipient }}</p><p>{{ order.phone }}</p><p>{{ order.address }}</p></div>
+  </div>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Товар</th><th>Количество</th><th>Цена за единицу</th><th>Сумма</th></tr></thead>
+    <tbody>{% for item in order.items %}<tr><td>{{ item.name }}</td><td>{{ item.quantity }} {{ item.unit }}</td><td>{{ item.price|money }}</td><td>{{ (item.price * item.quantity)|money }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <div class="order-total">Итого: {{ order.total|money }}</div>
+</article>
+{% else %}
+<div class="panel empty"><h2>Заказов пока нет</h2><p class="muted">Здесь появятся заказы после оформления покупателями.</p></div>
+{% endfor %}
+{% endblock %}
